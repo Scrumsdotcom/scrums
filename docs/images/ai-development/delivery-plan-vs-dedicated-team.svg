@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-label="Delivery Plan compared with a dedicated team" font-family="'IBM Plex Sans', system-ui, sans-serif">
+<rect width="720" height="560" rx="16" fill="#ffffff"/>
+<text x="186" y="48" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="20" font-weight="700" letter-spacing="1" fill="#041745">DELIVERY PLAN</text>
+<text x="534" y="48" text-anchor="middle" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="20" font-weight="700" letter-spacing="1" fill="#041745">DEDICATED TEAM</text>
+<rect x="24" y="76" width="324" height="88" rx="10" fill="#ffffff" stroke="#145aff" stroke-width="2"/>
+<text x="186.0" y="114.0" text-anchor="middle" font-size="19" font-weight="600" fill="#041745">Your backlog</text>
+<text x="186.0" y="140.0" text-anchor="middle" font-size="16" fill="#4b5670">You set the order</text>
+<rect x="372" y="76" width="324" height="88" rx="10" fill="#ffffff" stroke="#145aff" stroke-width="2"/>
+<text x="534.0" y="114.0" text-anchor="middle" font-size="19" font-weight="600" fill="#041745">Your roadmap</text>
+<text x="534.0" y="140.0" text-anchor="middle" font-size="16" fill="#4b5670">You lead the priorities</text>
+<path d="M186 174v28m-7-8l7 8 7-8" fill="none" stroke="#145aff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M534 174v28m-7-8l7 8 7-8" fill="none" stroke="#145aff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="212" width="324" height="196" rx="10" fill="#145aff" stroke="#145aff" stroke-width="2"/>
+<text x="186.0" y="304.0" text-anchor="middle" font-size="19" font-weight="600" fill="#ffffff">One active workstream</text>
+<text x="186.0" y="330.0" text-anchor="middle" font-size="16" fill="#ffffff">Run by our delivery owner</text>
+<rect x="372" y="212" width="324" height="196" rx="10" fill="#eef3ff" stroke="#145aff" stroke-width="2"/>
+<rect x="388" y="224" width="292" height="29" rx="6" fill="#ffffff"/><text x="534" y="244" text-anchor="middle" font-size="16" fill="#041745">Lead</text>
+<rect x="388" y="259" width="292" height="29" rx="6" fill="#ffffff"/><text x="534" y="279" text-anchor="middle" font-size="16" fill="#041745">Forward-deployed engineer</text>
+<rect x="388" y="294" width="292" height="29" rx="6" fill="#ffffff"/><text x="534" y="314" text-anchor="middle" font-size="16" fill="#041745">Engineer</text>
+<rect x="388" y="329" width="292" height="29" rx="6" fill="#ffffff"/><text x="534" y="349" text-anchor="middle" font-size="16" fill="#041745">Engineer</text>
+<rect x="388" y="364" width="292" height="29" rx="6" fill="#ffffff"/><text x="534" y="384" text-anchor="middle" font-size="16" fill="#041745">Agent stack</text>
+<path d="M186 418v28m-7-8l7 8 7-8" fill="none" stroke="#145aff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M534 418v28m-7-8l7 8 7-8" fill="none" stroke="#145aff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="24" y="456" width="324" height="80" rx="10" fill="#041745" stroke="#041745" stroke-width="2"/>
+<text x="186.0" y="490.0" text-anchor="middle" font-size="19" font-weight="600" fill="#ffffff">Shipped to your repos</text>
+<text x="186.0" y="516.0" text-anchor="middle" font-size="16" fill="#cdd9ff">One priority at a time</text>
+<rect x="372" y="456" width="324" height="80" rx="10" fill="#041745" stroke="#041745" stroke-width="2"/>
+<text x="534.0" y="490.0" text-anchor="middle" font-size="19" font-weight="600" fill="#ffffff">Your product</text>
+<text x="534.0" y="516.0" text-anchor="middle" font-size="16" fill="#cdd9ff">A team that works only on it</text>
+</svg>
