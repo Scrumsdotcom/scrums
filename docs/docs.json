@@ -305,8 +305,7 @@
               "platform/core-concepts",
               "platform/plans",
               "platform/human-ai-collaboration",
-              "platform/comparing-delivery-models",
-              "platform/delivery-plan-vs-dedicated-team"
+              "platform/comparing-delivery-models"
             ]
           },
           {
@@ -370,6 +369,7 @@
             "pages": [
               "ai-development/index",
               "ai-development/whats-included",
+              "ai-development/delivery-plan-vs-dedicated-team",
               "ai-development/starting-your-plan",
               "ai-development/requests",
               "ai-development/tracking-delivery",
