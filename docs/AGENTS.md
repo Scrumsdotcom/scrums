@@ -20,6 +20,10 @@ This folder is the Mintlify source for the Scrums.com documentation at https://w
 6. **No secrets.** Example keys and tokens use obvious placeholders, for example `sk_live_xxxxxxxxxxxxxxxx`. This repository is public.
 7. **No agent attribution.** Do not add AI co-author trailers or "Generated with" lines to commits or pull requests.
 
+### FAQs
+
+FAQs are published at https://www.scrums.com/faqs. Link to that page instead of adding an FAQ page or section to these docs. The `docs-faq-check` workflow checks this, and you can run it locally with `node .github/scripts/docs-faq-check.mjs`.
+
 ## Style
 
 - Use active voice and second person ("you").

@@ -1,0 +1,27 @@
+name: docs-faq-check
+
+# https://www.scrums.com/faqs is the only FAQ page. This check keeps FAQ pages
+# and FAQ navigation entries out of docs/.
+
+on:
+  pull_request:
+    paths:
+      - "docs/**"
+      - ".github/scripts/docs-faq-check.mjs"
+      - ".github/workflows/docs-faq-check.yml"
+  push:
+    branches: [main]
+    paths:
+      - "docs/**"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: node .github/scripts/docs-faq-check.mjs
