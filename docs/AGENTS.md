@@ -20,6 +20,17 @@ This folder is the Mintlify source for the Scrums.com documentation at https://w
 6. **No secrets.** Example keys and tokens use obvious placeholders, for example `sk_live_xxxxxxxxxxxxxxxx`. This repository is public.
 7. **No agent attribution.** Do not add AI co-author trailers or "Generated with" lines to commits or pull requests.
 
+### FAQ rule
+
+- `/faqs` (https://www.scrums.com/faqs) is the only FAQ URL on scrums.com.
+- No FAQ page, FAQ section or `faqs.mdx` under `/docs`. Not under `/docs/resources`, and not anywhere else in the docs.
+- A question gets a short answer on `/faqs`, with a link to the page that has the detail. If the answer needs more than ~3 sentences, it is a full docs page, not a FAQ.
+- Docs pages link to `/faqs` (with an anchor). They do not copy the answers.
+- Commercial pages may link to `/faqs`. They do not get new FAQ blocks. Exception: the existing `/pricing` FAQ owns pricing detail; it must not conflict with `/faqs`.
+- One fact, one place: if a fact changes, change it in its source page, then check `/faqs`.
+
+The `docs-faq-check` workflow fails if a file path under `docs/` or an entry in the `docs.json` navigation contains "faq", other than the external link to https://www.scrums.com/faqs. Run it locally with `node .github/scripts/docs-faq-check.mjs`.
+
 ## Style
 
 - Use active voice and second person ("you").
