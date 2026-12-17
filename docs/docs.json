@@ -287,7 +287,11 @@
             "group": "Resources",
             "pages": [
               "resources/overview",
-              "resources/faqs",
+              {
+                "type": "link",
+                "title": "FAQs",
+                "href": "https://www.scrums.com/faqs"
+              },
               "resources/best-practices",
               "resources/support"
             ]
